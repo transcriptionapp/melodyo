@@ -129,7 +129,7 @@ Include the name [child's name] naturally in the chorus.
 ## 🎬 Demo
 
 ### Product Video
-[Watch the demo video](./assets/ProductPreview.mp4)
+[![Watch the demo](https://img.youtube.com/vi/dmDjiTs8j5I/0.jpg)](https://youtube.com/shorts/dmDjiTs8j5I)
 
 ### Screenshots
 
