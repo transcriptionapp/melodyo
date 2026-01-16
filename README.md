@@ -13,9 +13,9 @@
 
 **This repository contains documentation only.**
 
-The full source code is not publicly available because **Melodyo is being developed as a commercial product** with plans to launch as a startup. We're sharing our architecture, approach, and demo materials for hackathon evaluation purposes.
+I'm keeping the source code private for now because I genuinely believe in this idea and want to explore turning it into a real product after the hackathon. I'm sharing the architecture, approach, and demo materials here for evaluation.
 
-We're happy to discuss technical implementation details with judges upon request.
+Happy to walk through the code with judges if needed!
 
 ---
 
@@ -36,7 +36,7 @@ Melodyo is a mobile-first web app that transforms photos of children's toys, boo
 
 Melodyo uses **ElevenLabs' Text-to-Song API** as the core engine for music generation.
 
-### How We Use ElevenLabs
+### How I Use ElevenLabs
 
 ```
 ┌─────────────────┐     ┌─────────────────┐     ┌─────────────────┐
@@ -53,20 +53,22 @@ Melodyo uses **ElevenLabs' Text-to-Song API** as the core engine for music gener
 
 ### Why ElevenLabs?
 
-1. **Natural-sounding vocals** - Critical for children's content; robotic voices break the magic
-2. **Emotional range** - Warm, gentle tones appropriate for young listeners
-3. **Fast generation** - ~45-60 seconds keeps impatient little listeners engaged
-4. **Consistent quality** - Reliable output across diverse lyric inputs
-5. **Child-safe outputs** - No risk of inappropriate content generation
+I tested a few different audio generation APIs, and ElevenLabs stood out for children's content:
 
-### Our Approach to Audio Generation
+1. **Natural-sounding vocals** - Robotic voices completely break the magic for kids
+2. **Emotional range** - Can produce warm, gentle tones that feel safe for young listeners
+3. **Fast generation** - ~45-60 seconds keeps impatient toddlers from losing interest
+4. **Consistent quality** - Reliable output even with creative/unusual lyric inputs
+5. **Child-safe outputs** - No risk of generating anything inappropriate
 
-We craft prompts that specify:
-- **Genre**: Upbeat children's music, lullabies, or adventure themes based on scene analysis
-- **Mood**: Matched to the emotional context (playful, calming, exciting)
-- **Vocal style**: Warm, friendly, age-appropriate delivery
-- **Tempo**: Moderate pace suitable for young children
-- **Instrumentation**: Gentle acoustic elements, no harsh sounds
+### My Approach to Audio Generation
+
+I spent a lot of time tuning prompts to get the right feel. The key parameters:
+- **Genre**: Upbeat children's music, lullabies, or adventure themes based on what's in the photo
+- **Mood**: Matched to the scene (playful, calming, exciting)
+- **Vocal style**: Warm, friendly, never intense or overwhelming
+- **Tempo**: Moderate pace that kids can follow along to
+- **Instrumentation**: Acoustic guitar, gentle percussion—nothing harsh
 
 Example prompt structure:
 ```
@@ -142,13 +144,13 @@ Include the name [child's name] naturally in the chorus.
 
 ## 💡 The Story Behind Melodyo
 
-Melodyo started from a personal moment.
+This project started from a real moment with my kid.
 
-As a parent, I read to my child every day. One day, we made up a simple song together about his favorite superhero. What surprised me was what happened next: he listened to that song *again and again*, far more than any book or store-bought music.
+I read to him every day. One evening, we made up a silly song together about his favorite superhero toy. Nothing fancy—just something off the top of my head. But what surprised me was what happened next: he wanted to hear that song *over and over*, way more than any book or Spotify playlist.
 
-That sparked a question: **What if any parent could turn their child's favorite toy into a personalized song—without having to write it themselves?**
+That got me thinking: **What if any parent could create a personalized song for their child—without needing to be musical?**
 
-That question became Melodyo.
+That question became Melodyo. I built the first version in a weekend, showed it to a few parent friends, and the reaction convinced me this could be something real.
 
 ---
 
@@ -158,8 +160,8 @@ That question became Melodyo.
 
 | Criterion | How Melodyo Addresses It |
 |-----------|-------------------------|
-| **Uses voice/audio** | ElevenLabs Text-to-Song API is the core product engine |
-| **Improves how people create** | Parents create personalized music without musical skill |
+| **Uses voice/audio** | ElevenLabs Text-to-Song API is the core engine |
+| **Improves how people create** | Parents create personalized music without any musical skill |
 | **Improves how people communicate** | Songs become shared moments between parent and child |
 | **Improves access to information** | Stories become accessible through music for pre-readers |
 
@@ -169,37 +171,35 @@ That question became Melodyo.
 |-----------|-------------|
 | **Innovation (25%)** | Novel use of AI to transform photos into songs; unique parent-child use case |
 | **Execution (25%)** | Polished, production-ready app; handles real-world photo quality |
-| **Impact (25%)** | Addresses real need for personalized children's content; scalable SaaS model |
+| **Impact (25%)** | Addresses real need for personalized children's content |
 | **Sponsor Integration (25%)** | ElevenLabs is the primary audio generation engine |
 
 ---
 
 ## 🚀 What's Next
 
-Melodyo is being developed as a **commercial product** with plans to:
+I'm hoping to take Melodyo beyond the hackathon. My roadmap:
 
-- Launch publicly in Q1 2026
-- Expand voice customization options
-- Add multi-language support
-- Partner with children's content creators
-- Explore licensing with toy/book publishers
+- Launch publicly after getting user feedback
+- Add more voice and style customization
+- Multi-language support (starting with Spanish and French)
+- Maybe partner with children's content creators or educators
+
+I don't know if it'll become a real business, but I'm excited to find out.
 
 ---
 
-## 👤 Team
+## 👤 About Me
 
 **Dimitrij Nabatov**
-Solo founder & developer
 
-- Building Melodyo as a startup
-- Background in software engineering
-- Parent of a toddler (the original beta tester)
+- Student & aspiring founder
+- Parent of a toddler (the original beta tester and harshest critic)
+- Built this because I wanted it to exist
 
 ---
 
 ## 📬 Contact
-
-For hackathon judges or interested parties:
 
 - **Demo**: [melodyo.app](https://melodyo.app)
 - **Email**: hello@melodyo.app
@@ -208,7 +208,7 @@ For hackathon judges or interested parties:
 
 ## 📄 License
 
-This documentation is provided for hackathon evaluation purposes.
-The Melodyo product and its source code are proprietary.
+This documentation is provided for hackathon evaluation.
+Source code is private while I figure out where to take this project.
 
-© 2026 Melodyo. All rights reserved.
+© 2026 Dimitrij Nabatov
